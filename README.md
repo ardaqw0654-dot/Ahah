@@ -1,2 +1,3 @@
-# Ahah
-Qjqjkwjw
+# elifimebarismateklifi:))
+İnsallah kabul eder
+
